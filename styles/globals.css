@@ -1,0 +1,111 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card Styling */
+div.text-center {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 3rem;
+    border-radius: 2rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    max-width: 500px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* Heading */
+h1.welcome {
+    font-size: 2.8rem;
+    color: #1f2937;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+h1.welcome::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #4f46e5;
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+}
+
+/* Paragraphs */
+p {
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* Feature List */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 1.5rem;
+}
+
+ul li {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+    color: #374151;
+}
+.organize{
+    margin-bottom: 15px;
+}
+
+ul li::before {
+    
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1rem;
+}
+
+/* Button Styling */
+.go-too {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, #4f46e5, #3b82f6);
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(79, 70, 229, 0.4);
+}
+
+
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media screen and (max-width: 640px) {
+    div.text-center {
+        padding: 2rem;
+    }
+
+    h1.welcome {
+        font-size: 2rem;
+    }
+
+    ul li {
+        font-size: 0.95rem;
+    }
+}
